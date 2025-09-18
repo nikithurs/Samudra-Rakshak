@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base app theme -->
+    <style name="Theme.SamudraRakshakV1" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+    </style>
+
+    <!-- NoActionBar variant -->
+    <style name="Theme.SamudraRakshakV1.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!--  Add these missing ones -->
+    <style name="Theme.SamudraRakshakV1.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="Theme.SamudraRakshakV1.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <!-- Simple AlertDialog style -->
+    <style name="CustomAlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <!-- Rounded corners and light background -->
+        <item name="android:background">@android:color/white</item>
+    </style>
+
+</resources>

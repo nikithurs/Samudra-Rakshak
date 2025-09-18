@@ -1,0 +1,29 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Samudra Rakshak</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_more">More</string>
+
+    <!-- Roles -->
+    <string name="role_citizen">Citizen</string>
+    <string name="role_official">Official</string>
+    <string name="role_analyst">Analyst</string>
+    <string name="select_role">Select Role</string>
+    <string name="select_language">Select Language</string>
+
+    <!-- Drawer / Navigation header -->
+    <string name="nav_header_desc">Navigation Header Description</string>
+    <string name="nav_header_title">Samudra Rakshak</string>
+    <string name="nav_header_subtitle">By Pathfinders Team</string>
+
+    <!-- Drawer menu items -->
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+
+    <!-- Action menu -->
+    <string name="action_settings">Settings</string>
+</resources>
